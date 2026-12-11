@@ -8,6 +8,13 @@
       "description": "36634 nodi, 76424 archi",
       "bytes": 1356933,
       "url": "https://github.com/giosanny/park-walk-eta-mappe/releases/download/mappe-v1/rovereto.bin"
+    },
+    {
+      "id": "trento",
+      "name": "Trento",
+      "description": "48314 nodi, 106076 archi",
+      "bytes": 1852918,
+      "url": "https://github.com/giosanny/park-walk-eta-mappe/releases/download/mappe-v1/trento.bin"
     }
   ]
 }
