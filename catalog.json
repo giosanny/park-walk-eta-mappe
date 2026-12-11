@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "areas": [
+    {
+      "id": "rovereto",
+      "name": "Rovereto",
+      "description": "36634 nodi, 76424 archi",
+      "bytes": 1356933,
+      "url": "https://github.com/giosanny/park-walk-eta-mappe/releases/download/mappe-v1/rovereto.bin"
+    }
+  ]
+}
